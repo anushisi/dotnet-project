@@ -1,0 +1,133 @@
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Application.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Application.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Application.dll
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Application.pdb
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\anush\Downloads\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.dll
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.pdb
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\anush\OneDrive\Desktop\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.dll
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.pdb
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\Anusha.Kumari\Downloads\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\Anusha.Kumari\Desktop\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.dll
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.pdb
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\anush\Downloads\expense-project 2\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.deps.json
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.runtimeconfig.json
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.dll
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.dll
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\MyApp.Dto.pdb
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\bin\Debug\net8.0\Myapp.Core.pdb
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.AssemblyInfo.cs
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.In.ADFC2302.Up2Date
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\refint\Myapp.Infrastructure.dll
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.pdb
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\Myapp.Infrastructure.genruntimeconfig.cache
+C:\Users\anush\OneDrive\Desktop\Anu-expenseproj\expense-project 1\expense-project\expense-project\Expense-project1\Myapp.Infrastructure\obj\Debug\net8.0\ref\Myapp.Infrastructure.dll

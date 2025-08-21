@@ -1,0 +1,986 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\controller\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\controller\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\controller\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\controller\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\controller\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\controller\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\mappings\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\mappings\\usermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\resetpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\resetpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\interfaces\\ireportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\interfaces\\ireportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D66271A-ECF1-4542-83E4-0D46A432568C}|Unit-testing\\Unit-testing.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\unit-testing\\transactionrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D66271A-ECF1-4542-83E4-0D46A432568C}|Unit-testing\\Unit-testing.csproj|solutionrelative:unit-testing\\transactionrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\models\\transactionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\models\\transactionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\persistence\\expensetrackerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\persistence\\expensetrackerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\createtransactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\createtransactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\mappings\\transactionmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\mappings\\transactionmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D66271A-ECF1-4542-83E4-0D46A432568C}|Unit-testing\\Unit-testing.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\unit-testing\\unit-testing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D66271A-ECF1-4542-83E4-0D46A432568C}|Unit-testing\\Unit-testing.csproj|solutionrelative:unit-testing\\unit-testing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ExpenseTrackerDataBase/True/SqlTable/dbo.Transactions.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Anusha.Kumari\\Downloads\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250707043307_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\mappings\\categorymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\mappings\\categorymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\externalservices\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\externalservices\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\externaldtos\\currencyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\externaldtos\\currencyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\interfaces\\icurrencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\interfaces\\icurrencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\myapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\myapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\entities\\userupdatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\entities\\userupdatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\entities\\resetpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\entities\\resetpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\entities\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\entities\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\expense-project1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\expense-project1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.core\\myapp.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{69A11C47-E5ED-49FF-96D9-B9FE4E973347}|Myapp.Core\\Myapp.Core.csproj|solutionrelative:myapp.core\\myapp.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\myapp.dto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\myapp.dto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\expense-project1\\expense-project1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{284C9FC8-F67C-4671-A301-0BAA1FD5B94B}|Expense-project1\\Expense-project1.csproj|solutionrelative:expense-project1\\expense-project1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.application\\dtos\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FB2BE0-6098-4105-9CEC-FBD6284A9772}|MyApp.Application\\MyApp.Dto.csproj|solutionrelative:myapp.application\\dtos\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\CategoryRoutes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\UserEndpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\ReportEndpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\TransactionEndpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250724055636_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|c:\\users\\anush\\onedrive\\desktop\\anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\expense-project1\\myapp.infrastructure\\migrations\\20250801102453_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DF9DF7-1A44-4573-A403-7CE07C864B60}|Myapp.Infrastructure\\Myapp.Infrastructure.csproj|solutionrelative:myapp.infrastructure\\migrations\\20250801102453_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResetPasswordRequest.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\ResetPasswordRequest.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\ResetPasswordRequest.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\ResetPasswordRequest.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\ResetPasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T09:17:59.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Mappings\\UserMappingProfile.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Mappings\\UserMappingProfile.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Mappings\\UserMappingProfile.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Mappings\\UserMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T06:50:19.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Expense-project1\\Controller\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\CategoryController.cs",
+              "RelativeToolTip": "Expense-project1\\Controller\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:25:08.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\ReportController.cs",
+              "RelativeDocumentMoniker": "Expense-project1\\Controller\\ReportController.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\ReportController.cs",
+              "RelativeToolTip": "Expense-project1\\Controller\\ReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:25:53.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\TransactionController.cs",
+              "RelativeDocumentMoniker": "Expense-project1\\Controller\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\TransactionController.cs",
+              "RelativeToolTip": "Expense-project1\\Controller\\TransactionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:26:48.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\UserController.cs",
+              "RelativeDocumentMoniker": "Expense-project1\\Controller\\UserController.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controller\\UserController.cs",
+              "RelativeToolTip": "Expense-project1\\Controller\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:22:31.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Models\\UserModel.cs",
+              "RelativeToolTip": "Myapp.Core\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:31:28.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T09:46:29.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\UserService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:50:51.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Myapp.Core\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBQAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T08:38:15.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:35:29.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20250801102453_initial.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250801102453_initial.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Migrations\\20250801102453_initial.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250801102453_initial.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Migrations\\20250801102453_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:24:54.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Program.cs",
+              "RelativeDocumentMoniker": "Expense-project1\\Program.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Program.cs",
+              "RelativeToolTip": "Expense-project1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T06:51:17.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IReportRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\IReportRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Interfaces\\IReportRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\IReportRepository.cs",
+              "RelativeToolTip": "Myapp.Core\\Interfaces\\IReportRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T04:29:05.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\Interfaces\\IReportService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\IReportService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\Interfaces\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:52:56.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\ReportService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:52:25.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReportRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\ReportRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Repositories\\ReportRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\ReportRepository.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Repositories\\ReportRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T04:30:24.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\UserEndpoints.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\UserEndpoints.cs",
+              "ToolTip": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\UserEndpoints.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\UserEndpoints.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAwwPAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T07:34:08.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CategoryRoutes.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\CategoryRoutes.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\CategoryRoutes.cs",
+              "ToolTip": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\CategoryRoutes.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\CategoryRoutes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T08:08:09.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ReportEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\ReportEndpoints.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\ReportEndpoints.cs",
+              "ToolTip": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\ReportEndpoints.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\ReportEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T08:37:05.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "TransactionEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\TransactionEndpoints.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\TransactionEndpoints.cs",
+              "ToolTip": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\TransactionEndpoints.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Controllers\\TransactionEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T19:08:26.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\CategoryDTO.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\CategoryDTO.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\CategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T07:19:00.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20250724055636_initial.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250724055636_initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250724055636_initial.cs",
+              "ToolTip": "C:\\Users\\anush\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250724055636_initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Downloads\\expense-project 2\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250724055636_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T05:56:36.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TransactionRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Unit-testing\\TransactionRepositoryTests.cs",
+              "RelativeDocumentMoniker": "Unit-testing\\TransactionRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Unit-testing\\TransactionRepositoryTests.cs",
+              "RelativeToolTip": "Unit-testing\\TransactionRepositoryTests.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T09:45:01.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAADwv00AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T09:53:42.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TransactionModel.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Models\\TransactionModel.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Models\\TransactionModel.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Models\\TransactionModel.cs",
+              "RelativeToolTip": "Myapp.Core\\Models\\TransactionModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:32:28.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\Category.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Entities\\Category.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:14:01.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\User.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T07:02:19.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TransactionDto.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\TransactionDto.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\TransactionDto.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\TransactionDto.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\TransactionDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T08:51:39.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExpenseTrackerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Persistence\\ExpenseTrackerDbContext.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Persistence\\ExpenseTrackerDbContext.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Persistence\\ExpenseTrackerDbContext.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Persistence\\ExpenseTrackerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T05:31:17.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateTransactionDto.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\CreateTransactionDto.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\CreateTransactionDto.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\CreateTransactionDto.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\CreateTransactionDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T10:04:49.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\Transaction.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:19:55.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TransactionMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Mappings\\TransactionMappingProfile.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Mappings\\TransactionMappingProfile.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Mappings\\TransactionMappingProfile.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Mappings\\TransactionMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T04:53:53.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Unit-testing.csproj",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Unit-testing\\Unit-testing.csproj",
+              "RelativeDocumentMoniker": "Unit-testing\\Unit-testing.csproj",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Unit-testing\\Unit-testing.csproj",
+              "RelativeToolTip": "Unit-testing\\Unit-testing.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-08T07:26:17.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\TransactionService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\TransactionService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:52:10.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "dbo.Transactions.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ExpenseTrackerDataBase/True/SqlTable/dbo.Transactions.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ExpenseTrackerDataBase/True/SqlTable/dbo.Transactions.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-08T06:20:31.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T09:48:40.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250707043307_initial.cs",
+              "DocumentMoniker": "C:\\Users\\Anusha.Kumari\\Downloads\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250707043307_initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Anusha.Kumari\\Downloads\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250707043307_initial.cs",
+              "ToolTip": "C:\\Users\\Anusha.Kumari\\Downloads\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250707043307_initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Anusha.Kumari\\Downloads\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Migrations\\20250707043307_initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:33:07.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoryMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Mappings\\CategoryMappingProfile.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Mappings\\CategoryMappingProfile.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Mappings\\CategoryMappingProfile.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Mappings\\CategoryMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T07:20:05.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ICurrencyService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\ICurrencyService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\Interfaces\\ICurrencyService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\ICurrencyService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\Interfaces\\ICurrencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T11:40:19.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CurrencyResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\ExternalDtos\\CurrencyResponseDto.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\ExternalDtos\\CurrencyResponseDto.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\ExternalDtos\\CurrencyResponseDto.cs",
+              "RelativeToolTip": "MyApp.Application\\ExternalDtos\\CurrencyResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T11:45:16.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CurrencyService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\ExternalServices\\CurrencyService.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\ExternalServices\\CurrencyService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\ExternalServices\\CurrencyService.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\ExternalServices\\CurrencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T11:47:50.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Models\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Models\\CategoryModel.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Models\\CategoryModel.cs",
+              "RelativeToolTip": "Myapp.Core\\Models\\CategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:33:20.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Myapp.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Myapp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Myapp.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Myapp.Infrastructure.csproj",
+              "RelativeToolTip": "Myapp.Infrastructure\\Myapp.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-16T05:20:47.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ITransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\ITransactionService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\Interfaces\\ITransactionService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\ITransactionService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\Interfaces\\ITransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:52:47.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:52:32.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Myapp.Core\\Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T11:52:58.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Interfaces\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\ITransactionRepository.cs",
+              "RelativeToolTip": "Myapp.Core\\Interfaces\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T09:37:28.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Myapp.Core\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "Myapp.Core\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T08:39:56.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserUpdateModel.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\UserUpdateModel.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Entities\\UserUpdateModel.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\UserUpdateModel.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Entities\\UserUpdateModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:53:27.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ResetPasswordRequest.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\ResetPasswordRequest.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Entities\\ResetPasswordRequest.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\ResetPasswordRequest.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Entities\\ResetPasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:53:57.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Myapp.Infrastructure\\Entities\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Infrastructure\\Entities\\LoginModel.cs",
+              "RelativeToolTip": "Myapp.Infrastructure\\Entities\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:54:04.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Expense-project1.csproj",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Expense-project1.csproj",
+              "RelativeDocumentMoniker": "Expense-project1\\Expense-project1.csproj",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Expense-project1.csproj",
+              "RelativeToolTip": "Expense-project1\\Expense-project1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-13T06:56:10.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T06:29:14.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Myapp.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Myapp.Core.csproj",
+              "RelativeDocumentMoniker": "Myapp.Core\\Myapp.Core.csproj",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Myapp.Core\\Myapp.Core.csproj",
+              "RelativeToolTip": "Myapp.Core\\Myapp.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-03T07:21:01.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Expense-project1\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\appsettings.Development.json",
+              "RelativeToolTip": "Expense-project1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-17T05:18:33.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MyApp.Dto.csproj",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\MyApp.Dto.csproj",
+              "RelativeDocumentMoniker": "MyApp.Application\\MyApp.Dto.csproj",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\MyApp.Dto.csproj",
+              "RelativeToolTip": "MyApp.Application\\MyApp.Dto.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-16T05:20:27.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RegisterUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\RegisterUserDto.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\RegisterUserDto.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\RegisterUserDto.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\RegisterUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T07:46:25.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RefreshTokenRequest.cs",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\RefreshTokenRequest.cs",
+              "RelativeDocumentMoniker": "MyApp.Application\\DTOs\\RefreshTokenRequest.cs",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\MyApp.Application\\DTOs\\RefreshTokenRequest.cs",
+              "RelativeToolTip": "MyApp.Application\\DTOs\\RefreshTokenRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T08:52:06.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Expense-project1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Expense-project1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-13T06:43:53.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Expense-project1.http",
+              "DocumentMoniker": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Expense-project1.http",
+              "RelativeDocumentMoniker": "Expense-project1\\Expense-project1.http",
+              "ToolTip": "C:\\Users\\anush\\OneDrive\\Desktop\\Anu-expenseproj\\expense-project 1\\expense-project\\expense-project\\Expense-project1\\Expense-project1\\Expense-project1.http",
+              "RelativeToolTip": "Expense-project1\\Expense-project1.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-06-17T05:18:38.906Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
